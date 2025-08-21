@@ -6,7 +6,8 @@ This project is a practice project to improve my frontend development skills.
 ---
 
 ## 🚀 Live Demo
-👉 [Click here to view](https://MMuusskkaann.github.io/Spotify-Clone/)  
+👉 [Click here to view](https://MMuusskkaann.github.io/Spotify-Clone/
+)  
 
 ---
 
